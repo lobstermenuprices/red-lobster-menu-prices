@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Red Lobster Menu: Search Every Dish by Price and Calories</title>
+<meta name="description" content="Search the Red Lobster Menu by dish or price. See every category with prices and calories, compare the seafood feasts, and find family meals and money-saving tips.">
+<meta name="robots" content="index, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=Karla:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How much does Red Lobster cost per person?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Plan on about $20 to $35 per person for a main dish and a drink before tax and tip. Lunch can be under $15, while lobster feasts run $40 to $50."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What comes free with a Red Lobster meal?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Warm Cheddar Bay Biscuits come to the table with most meals. Extra biscuits to go cost $4.99 for a half dozen."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the best value on the Red Lobster menu?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The Admiral’s Feast ($26.99) gives you several seafood favourites on one plate, and the Sailor’s Platter is $20.99. For groups, family platters start at $24.99."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which Red Lobster dishes are lowest in calories?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Grilled Shrimp (500), Garlic Shrimp Scampi (440), Atlantic Salmon (510) and the Garlic Lover’s Filet (340) are among the lightest mains."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How much is the Ultimate Feast?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "The Ultimate Feast is $44.79 and has about 1,280 calories. Create Your Own Ultimate Feast costs $49.79."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is this the official Red Lobster website?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. This is an unofficial fan guide and is not affiliated with Red Lobster. Prices and calories are approximate and can vary by location."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<header class="hd">
+  <div class="card">
+    <a href="#" class="logo"><span class="tag" aria-hidden="true"></span><span class="lt">Red Lobster<small>Menu</small></span></a>
+    <nav class="nav" aria-label="Main"><a href="#sections">Sections</a><a href="#feasts">Feasts</a><a href="#faq">FAQ</a></nav>
+    <a href="#finder" class="cta">Find a Dish</a>
+    <button class="hamb" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+<main>
+<section class="hero" id="finder">
+  <div class="wrap h-in">
+    <p class="kick">120 dishes · prices · calories</p>
+    <h1>Red Lobster Menu: Find Any Dish and Its Price</h1>
+    <p class="lede">Looking for something on the Red Lobster Menu? Type it below. Got a budget? Pick a price. You’ll see the price and calories in seconds. Want photos and the latest dishes too? Open the full <a href="https://redlobstermenuusa.com/">Red Lobster menu with prices</a>.</p>
+    <div class="finder">
+      <div class="f-row">
+        <label class="sr" for="q">Search dishes</label>
+        <input id="q" type="search" placeholder="Try “shrimp”, “lobster” or “Alfredo”…" autocomplete="off">
+        <label class="sr" for="mx">Max price</label>
+        <select id="mx"><option value="999">Any price</option><option value="10">Under $10</option><option value="15">Under $15</option><option value="20">Under $20</option><option value="30">Under $30</option></select>
+      </div>
+      <p class="f-c" id="fc"></p>
+      <ul class="res" id="res"></ul>
+    </div>
+  </div>
+</section>
+<section class="strip">
+  <div class="wrap s-in">
+    <div><b>$4.99</b><span>half dozen biscuits</span></div>
+    <div><b>$6.99</b><span>cheapest main</span></div>
+    <div><b>$16.99</b><span>Walt’s Favorite Shrimp</span></div>
+    <div><b>$44.79</b><span>Ultimate Feast</span></div>
+  </div>
+</section>
+<section class="sec" id="sections">
+  <div class="wrap">
+    <h2 class="h2">13 Sections, One Menu</h2>
+    <p class="sub">The Red Lobster Menu is big. Here’s every section at a glance, with its price range and three of its lowest-priced dishes. Tap a card to jump to the full list.</p>
+    <div class="cgrid"><a class="cc" href="#a-bowls"><span class="cc-n">01</span><h3>Pastas &amp; Bowls</h3><p>16 dishes · $6.99–$25.99</p><ul><li>Garlic Linguini Alfredo</li><li>Teriyaki Shrimp Bowl</li><li>Teriyaki Chicken Bowl</li></ul></a><a class="cc" href="#a-lunch"><span class="cc-n">02</span><h3>Lunch Favorites</h3><p>9 dishes · $9.99–$20.99</p><ul><li>Soup, Salad &amp; Cheddar Bay Biscuits</li><li>Four-Cheese Flatbread</li><li>Grilled Chicken Sandwich</li></ul></a><a class="cc" href="#a-shrimp"><span class="cc-n">03</span><h3>Shrimp Classics</h3><p>5 dishes · $15.99–$22.99</p><ul><li>Garlic Shrimp Scampi</li><li>Walt’s Favorite Shrimp</li><li>Grilled Shrimp</li></ul></a><a class="cc" href="#a-starters"><span class="cc-n">04</span><h3>Starters &amp; Soups</h3><p>17 dishes · $5.99–$17.99</p><ul><li>New England Clam Chowder (cup)</li><li>Chicken Tortilla Soup (cup)</li><li>New England Clam Chowder (bowl)</li></ul></a><a class="cc" href="#a-garlic"><span class="cc-n">05</span><h3>Garlic Lover’s</h3><p>6 dishes · $23.99–$46.78</p><ul><li>Garlic Lover’s Salmon</li><li>Garlic Lover’s Crab</li><li>Surf &amp; Turf: Lobster &amp; Sirloin</li></ul></a><a class="cc" href="#a-combos"><span class="cc-n">06</span><h3>Seafood Combinations</h3><p>6 dishes · $20.99–$49.79</p><ul><li>Sailor’s Platter</li><li>Admiral’s Feast</li><li>Lobster, Shrimp and Salmon</li></ul></a><a class="cc" href="#a-boils"><span class="cc-n">07</span><h3>Crab &amp; Boils</h3><p>3 dishes · $28.99–$44.79</p><ul><li>Sailor’s Boil</li><li>Crab Your Way</li><li>Mariner’s Boil</li></ul></a><a class="cc" href="#a-land"><span class="cc-n">08</span><h3>Chicken, Fish &amp; Beef</h3><p>12 dishes · $11.99–$28.79</p><ul><li>Cheeseburger</li><li>Grilled Chicken Sandwich</li><li>Crunch-Fried Flounder Sandwich</li></ul></a><a class="cc" href="#a-kids"><span class="cc-n">09</span><h3>Kids</h3><p>6 dishes · $6.99–$8.49</p><ul><li>Mac &amp; Cheese</li><li>Popcorn Shrimp</li><li>Crispy Chicken Tenders</li></ul></a><a class="cc" href="#a-desserts"><span class="cc-n">10</span><h3>Desserts</h3><p>6 dishes · $5.99–$10.99</p><ul><li>Brownie Dippers</li><li>Chocolate Wave</li><li>Key Lime Pie</li></ul></a><a class="cc" href="#a-sides"><span class="cc-n">11</span><h3>Sides &amp; Extras</h3><p>17 dishes · $3.49–$18.99</p><ul><li>Coleslaw</li><li>Green Beans</li><li>Baked Potato</li></ul></a><a class="cc" href="#a-drinks"><span class="cc-n">12</span><h3>Drinks</h3><p>4 dishes · $2.50–$6.49</p><ul><li>Canned &amp; Bottled Beverages</li><li>Fountain Drinks</li><li>Lemonades &amp; Iced Teas</li></ul></a><a class="cc" href="#a-family"><span class="cc-n">13</span><h3>Family Meals</h3><p>13 dishes · $24.99–$140.99</p><ul><li>Crispy Chicken Tenders Platter</li><li>Walt’s Favorite Shrimp Platter</li><li>Crunchy Popcorn Shrimp Platter</li></ul></a></div>
+  </div>
+</section>
+<section class="sec cream">
+  <div class="wrap nar">
+    <h2 class="h2">The Full Red Lobster Menu</h2>
+    <p class="sub">Open any section to see all its dishes with calories and prices. Every part of the Red Lobster Menu is here. The first one is already open for you.</p>
+    <div class="accs"><details class="ac" id="a-bowls" open><summary><span>Pastas &amp; Bowls</span><em>16 dishes · from $6.99</em></summary><p>Creamy linguini Alfredo and fresh rice bowls. Garlic Linguini Alfredo starts at just $6.99.</p><div class="tw"><table><thead><tr><th>Dish</th><th>Calories</th><th>Price</th></tr></thead><tbody><tr><td>Garlic Linguini Alfredo</td><td>540</td><td>$6.99</td></tr><tr><td>Teriyaki Shrimp Bowl</td><td>840</td><td>$12.49</td></tr><tr><td>Teriyaki Chicken Bowl</td><td>1,000</td><td>$12.49</td></tr><tr><td>Sesame-Soy Chicken Bowl</td><td>810</td><td>$15.99</td></tr><tr><td>Chicken Caesar Bowl</td><td>720</td><td>$15.99</td></tr><tr><td>Southwest Chicken Bowl</td><td>810</td><td>$15.99</td></tr><tr><td>Shrimp Caesar Bowl</td><td>660</td><td>$16.99</td></tr><tr><td>Southwest Shrimp Bowl</td><td>700</td><td>$16.99</td></tr><tr><td>Cajun Chicken Linguini Alfredo</td><td>1,060</td><td>$18.99</td></tr><tr><td>Classic Chicken Linguini Alfredo</td><td>1,010</td><td>$18.99</td></tr><tr><td>Shrimp Linguini Alfredo</td><td>930</td><td>$19.99</td></tr><tr><td>Sesame-Soy Salmon Bowl</td><td>1,140</td><td>$19.99</td></tr><tr><td>Salmon Caesar Bowl</td><td>830</td><td>$19.99</td></tr><tr><td>Steak Caesar Bowl</td><td>840</td><td>$19.99</td></tr><tr><td>Crab &amp; Shrimp Linguini Alfredo</td><td>1,450</td><td>$21.99</td></tr><tr><td>Lobster &amp; Shrimp Linguini</td><td>1,240</td><td>$25.99</td></tr></tbody></table></div></details>
+<details class="ac" id="a-lunch"><summary><span>Lunch Favorites</span><em>9 dishes · from $9.99</em></summary><p>Smaller prices for a midday meal, from flatbreads to sandwiches.</p><div class="tw"><table><thead><tr><th>Dish</th><th>Calories</th><th>Price</th></tr></thead><tbody><tr><td>Soup, Salad &amp; Cheddar Bay Biscuits</td><td>—</td><td>$9.99</td></tr><tr><td>Four-Cheese Flatbread</td><td>750</td><td>$9.99</td></tr><tr><td>Grilled Chicken Sandwich</td><td>1,190</td><td>$11.99</td></tr><tr><td>Cheeseburger</td><td>1,450</td><td>$11.99</td></tr><tr><td>Teriyaki Shrimp Bowl</td><td>840</td><td>$12.49</td></tr><tr><td>Crunch-Fried Flounder Sandwich</td><td>1,580</td><td>$12.99</td></tr><tr><td>Chicken Alfredo Flatbread</td><td>1,240</td><td>$13.99</td></tr><tr><td>Crispy Chicken Tenders</td><td>950</td><td>$15.99</td></tr><tr><td>Sailor’s Platter</td><td>1,910</td><td>$20.99</td></tr></tbody></table></div></details>
+<details class="ac" id="a-shrimp"><summary><span>Shrimp Classics</span><em>5 dishes · from $15.99</em></summary><p>Red Lobster is famous for shrimp. Garlic Shrimp Scampi is the lightest pick at 440 calories.</p><div class="tw"><table><thead><tr><th>Dish</th><th>Calories</th><th>Price</th></tr></thead><tbody><tr><td>Garlic Shrimp Scampi</td><td>440</td><td>$15.99</td></tr><tr><td>Walt’s Favorite Shrimp</td><td>520</td><td>$16.99</td></tr><tr><td>Grilled Shrimp</td><td>500</td><td>$16.99</td></tr><tr><td>Parrot Isle Coconut Shrimp</td><td>940</td><td>$17.99</td></tr><tr><td>Seaside Shrimp Trio</td><td>1,100</td><td>$22.99</td></tr></tbody></table></div></details>
+<details class="ac" id="a-starters"><summary><span>Starters &amp; Soups</span><em>17 dishes · from $5.99</em></summary><p>Soups from $5.99 and shareable starters for the table.</p><div class="tw"><table><thead><tr><th>Dish</th><th>Calories</th><th>Price</th></tr></thead><tbody><tr><td>New England Clam Chowder (cup)</td><td>280</td><td>$5.99</td></tr><tr><td>Chicken Tortilla Soup (cup)</td><td>160</td><td>$5.99</td></tr><tr><td>New England Clam Chowder (bowl)</td><td>500</td><td>$7.99</td></tr><tr><td>Chicken Tortilla Soup (bowl)</td><td>250</td><td>$7.99</td></tr><tr><td>Four-Cheese Flatbread</td><td>750</td><td>$9.99</td></tr><tr><td>Mozzarella Cheesesticks</td><td>730</td><td>$9.99</td></tr><tr><td>Cheesy Garlic Bread</td><td>1,120</td><td>$9.99</td></tr><tr><td>Seafood-Stuffed Mushrooms</td><td>360</td><td>$10.99</td></tr><tr><td>Parrot Isle Coconut Shrimp</td><td>660</td><td>$11.99</td></tr><tr><td>Crispy Dragon Shrimp</td><td>1,010</td><td>$12.99</td></tr><tr><td>Popcorn Shrimp</td><td>820</td><td>$12.99</td></tr><tr><td>Chicken Alfredo Flatbread</td><td>1,240</td><td>$13.99</td></tr><tr><td>Lobster Dip</td><td>890</td><td>$14.99</td></tr><tr><td>Hand-Breaded Calamari</td><td>1,000</td><td>$14.99</td></tr><tr><td>Crab Queso</td><td>930</td><td>$14.99</td></tr><tr><td>Lobster Flatbread</td><td>800</td><td>$16.99</td></tr><tr><td>Signature Seaside Sampler</td><td>1,740</td><td>$17.99</td></tr></tbody></table></div></details>
+<details class="ac" id="a-garlic"><summary><span>Garlic Lover’s</span><em>6 dishes · from $23.99</em></summary><p>Lobster, shrimp, crab and steak with roasted garlic butter.</p><div class="tw"><table><thead><tr><th>Dish</th><th>Calories</th><th>Price</th></tr></thead><tbody><tr><td>Garlic Lover’s Salmon</td><td>600</td><td>$23.99</td></tr><tr><td>Garlic Lover’s Crab</td><td>—</td><td>$30.49</td></tr><tr><td>Surf &amp; Turf: Lobster &amp; Sirloin</td><td>830</td><td>$37.79</td></tr><tr><td>Garlic Lover’s Dream</td><td>990</td><td>$39.99</td></tr><tr><td>Garlic Lover’s Lobster</td><td>650</td><td>$43.79</td></tr><tr><td>Surf &amp; Turf: Lobster &amp; Filet</td><td>770</td><td>$46.78</td></tr></tbody></table></div></details>
+<details class="ac" id="a-combos"><summary><span>Seafood Combinations</span><em>6 dishes · from $20.99</em></summary><p>Can’t pick one? These plates give you a bit of everything.</p><div class="tw"><table><thead><tr><th>Dish</th><th>Calories</th><th>Price</th></tr></thead><tbody><tr><td>Sailor’s Platter</td><td>1,910</td><td>$20.99</td></tr><tr><td>Admiral’s Feast</td><td>1,670</td><td>$26.99</td></tr><tr><td>Lobster, Shrimp and Salmon</td><td>1,180</td><td>$40.79</td></tr><tr><td>Lobster Lover’s Duo</td><td>600</td><td>$43.79</td></tr><tr><td>Ultimate Feast</td><td>1,280</td><td>$44.79</td></tr><tr><td>Create Your Own Ultimate Feast</td><td>—</td><td>$49.79</td></tr></tbody></table></div></details>
+<details class="ac" id="a-boils"><summary><span>Crab &amp; Boils</span><em>3 dishes · from $28.99</em></summary><p>Big, messy, buttery and fun. Made for seafood lovers.</p><div class="tw"><table><thead><tr><th>Dish</th><th>Calories</th><th>Price</th></tr></thead><tbody><tr><td>Sailor’s Boil</td><td>—</td><td>$28.99</td></tr><tr><td>Crab Your Way</td><td>—</td><td>$35.49</td></tr><tr><td>Mariner’s Boil</td><td>—</td><td>$44.79</td></tr></tbody></table></div></details>
+<details class="ac" id="a-land"><summary><span>Chicken, Fish &amp; Beef</span><em>12 dishes · from $11.99</em></summary><p>Not in the mood for shellfish? These are your picks.</p><div class="tw"><table><thead><tr><th>Dish</th><th>Calories</th><th>Price</th></tr></thead><tbody><tr><td>Cheeseburger</td><td>1,450</td><td>$11.99</td></tr><tr><td>Grilled Chicken Sandwich</td><td>1,190</td><td>$11.99</td></tr><tr><td>Crunch-Fried Flounder Sandwich</td><td>1,580</td><td>$12.99</td></tr><tr><td>Crispy Chicken Tenders</td><td>950</td><td>$15.99</td></tr><tr><td>Crunch-Fried Flounder</td><td>1,170</td><td>$17.99</td></tr><tr><td>Fish &amp; Chips</td><td>1,520</td><td>$17.99</td></tr><tr><td>Parmesan-Crusted Chicken</td><td>650</td><td>$18.99</td></tr><tr><td>Garlic Lover’s Sirloin</td><td>400</td><td>$19.79</td></tr><tr><td>Atlantic Salmon</td><td>510</td><td>$23.49</td></tr><tr><td>Garlic Lover’s Salmon</td><td>600</td><td>$23.99</td></tr><tr><td>Salmon New Orleans</td><td>1,170</td><td>$28.49</td></tr><tr><td>Garlic Lover’s Filet</td><td>340</td><td>$28.79</td></tr></tbody></table></div></details>
+<details class="ac" id="a-kids"><summary><span>Kids</span><em>6 dishes · from $6.99</em></summary><p>Kids’ plates cost $6.99 to $8.49.</p><div class="tw"><table><thead><tr><th>Dish</th><th>Calories</th><th>Price</th></tr></thead><tbody><tr><td>Mac &amp; Cheese</td><td>310</td><td>$6.99</td></tr><tr><td>Popcorn Shrimp</td><td>430</td><td>$7.99</td></tr><tr><td>Crispy Chicken Tenders</td><td>690</td><td>$7.99</td></tr><tr><td>Grilled Shrimp</td><td>80</td><td>$7.99</td></tr><tr><td>Grilled Chicken</td><td>170</td><td>$7.99</td></tr><tr><td>Golden-Fried Fish</td><td>530</td><td>$8.49</td></tr></tbody></table></div></details>
+<details class="ac" id="a-desserts"><summary><span>Desserts</span><em>6 dishes · from $5.99</em></summary><p>Sweet endings from $5.99.</p><div class="tw"><table><thead><tr><th>Dish</th><th>Calories</th><th>Price</th></tr></thead><tbody><tr><td>Brownie Dippers</td><td>670</td><td>$5.99</td></tr><tr><td>Chocolate Wave</td><td>1,110</td><td>$8.99</td></tr><tr><td>Key Lime Pie</td><td>580</td><td>$8.99</td></tr><tr><td>Classic Cheesecake</td><td>1,080</td><td>$9.99</td></tr><tr><td>Strawberry Cheesecake Bliss</td><td>1,170</td><td>$10.99</td></tr><tr><td>Brownie Overboard</td><td>1,020</td><td>$10.99</td></tr></tbody></table></div></details>
+<details class="ac" id="a-sides"><summary><span>Sides &amp; Extras</span><em>17 dishes · from $3.49</em></summary><p>Add a side or a little extra seafood to any plate.</p><div class="tw"><table><thead><tr><th>Dish</th><th>Calories</th><th>Price</th></tr></thead><tbody><tr><td>Coleslaw</td><td>110</td><td>$3.49</td></tr><tr><td>Green Beans</td><td>90</td><td>$3.49</td></tr><tr><td>Baked Potato</td><td>270</td><td>$3.49</td></tr><tr><td>Mashed Potatoes</td><td>210</td><td>$3.49</td></tr><tr><td>Seasoned Broccoli</td><td>190</td><td>$3.49</td></tr><tr><td>Hush Puppies</td><td>420</td><td>$3.49</td></tr><tr><td>Chesapeake Fries</td><td>510</td><td>$3.49</td></tr><tr><td>Orzo Rice</td><td>310</td><td>$3.49</td></tr><tr><td>House Side Salad</td><td>160</td><td>$4.49</td></tr><tr><td>Caesar Side Salad</td><td>360</td><td>$4.49</td></tr><tr><td>Crispy Brussels Sprouts</td><td>380</td><td>$4.99</td></tr><tr><td>Roasted Asparagus</td><td>90</td><td>$5.49</td></tr><tr><td>Creamy Lobster Mashed Potatoes</td><td>350</td><td>$8.49</td></tr><tr><td>Creamy Lobster Baked Potato</td><td>450</td><td>$8.49</td></tr><tr><td>Add Garlic Shrimp Scampi</td><td>220</td><td>$8.49</td></tr><tr><td>Add Snow Crab Legs</td><td>380</td><td>$15.99</td></tr><tr><td>Add Maine Lobster Tail</td><td>420</td><td>$18.99</td></tr></tbody></table></div></details>
+<details class="ac" id="a-drinks"><summary><span>Drinks</span><em>4 dishes · from $2.50</em></summary><p>Soft drinks, lemonades and frozen treats.</p><div class="tw"><table><thead><tr><th>Dish</th><th>Calories</th><th>Price</th></tr></thead><tbody><tr><td>Canned &amp; Bottled Beverages</td><td>150–170</td><td>$2.50</td></tr><tr><td>Fountain Drinks</td><td>140–160</td><td>$3.79</td></tr><tr><td>Lemonades &amp; Iced Teas</td><td>0–240</td><td>$3.79</td></tr><tr><td>Frozen Favorites &amp; Refreshers</td><td>180–460</td><td>$6.49</td></tr></tbody></table></div></details>
+<details class="ac" id="a-family"><summary><span>Family Meals</span><em>13 dishes · from $24.99</em></summary><p>Feed four or more with one order.</p><div class="tw"><table><thead><tr><th>Dish</th><th>Calories</th><th>Price</th></tr></thead><tbody><tr><td>Crispy Chicken Tenders Platter</td><td>4,850</td><td>$24.99</td></tr><tr><td>Walt’s Favorite Shrimp Platter</td><td>1,220</td><td>$27.99</td></tr><tr><td>Crunchy Popcorn Shrimp Platter</td><td>2,490</td><td>$30.99</td></tr><tr><td>Parrot Isle Coconut Shrimp Platter</td><td>2,660</td><td>$32.99</td></tr><tr><td>Game Day Bundle</td><td>—</td><td>$45.99</td></tr><tr><td>Fish Fry Family Meal</td><td>7,530</td><td>$45.99</td></tr><tr><td>Linguini Alfredo Family Meal</td><td>—</td><td>$51.99</td></tr><tr><td>Admiral’s Family Feast</td><td>5,590</td><td>$66.99</td></tr><tr><td>Sailor’s Boil Family Meal</td><td>—</td><td>$69.99</td></tr><tr><td>Create Your Own Family Feast</td><td>—</td><td>$69.99</td></tr><tr><td>Crab Your Way Family Meal</td><td>—</td><td>$82.99</td></tr><tr><td>Mariner’s Boil Family Meal</td><td>—</td><td>$99.99</td></tr><tr><td>Ultimate Family Feast</td><td>4,310</td><td>$140.99</td></tr></tbody></table></div></details>
+</div>
+    <p class="after">Prices are typical US prices before tax and may change a little by location. A dash (—) means calories aren’t listed.</p>
+  </div>
+</section>
+<section class="sec" id="feasts">
+  <div class="wrap nar">
+    <h2 class="h2">The Big Seafood Feasts, Compared</h2>
+    <p class="sub">Feasts are the classic way to try a bit of everything on the Red Lobster Menu. Here’s how they stack up on price and calories.</p>
+    <div class="feasts">
+      <div><h3>Sailor’s Platter</h3><b>$20.99</b><span>1,910 cal</span><p>The lowest-priced combo plate.</p></div>
+      <div><h3>Admiral’s Feast</h3><b>$26.99</b><span>1,670 cal</span><p>The best value for a mixed plate.</p></div>
+      <div><h3>Lobster, Shrimp &amp; Salmon</h3><b>$40.79</b><span>1,180 cal</span><p>A lighter lobster combo.</p></div>
+      <div><h3>Lobster Lover’s Duo</h3><b>$43.79</b><span>600 cal</span><p>Lobster-focused and the lightest feast.</p></div>
+      <div class="hot"><h3>Ultimate Feast</h3><b>$44.79</b><span>1,280 cal</span><p>The fan-favourite all-in-one plate.</p></div>
+      <div><h3>Create Your Own Feast</h3><b>$49.79</b><span>varies</span><p>Pick your own mix of seafood.</p></div>
+    </div>
+    <p class="after">Sharing one feast between two light eaters, with an extra side, is a smart way to cut the bill.</p>
+  </div>
+</section>
+<section class="sec red">
+  <div class="wrap two">
+    <div>
+      <h2 class="h2 l">Going for Lunch?</h2>
+      <p>Lunch picks on the Red Lobster Menu start at $9.99. You can get soup, salad and biscuits, a flatbread, a sandwich or a rice bowl, all for less than most dinner plates.</p>
+      <p>See the <a href="https://redlobstermenuusa.com/red-lobster-lunch-menu/">lunch-hour prices</a> for every plate and when they’re served.</p>
+    </div>
+    <div>
+      <h2 class="h2 l">Bringing the Kids?</h2>
+      <p>Kids’ plates on the Red Lobster Menu cost $6.99 to $8.49. Choices include Mac &amp; Cheese, Popcorn Shrimp, Chicken Tenders and Grilled Shrimp, which has only 80 calories.</p>
+      <p>Get the full list of <a href="https://redlobstermenuusa.com/red-lobster-kids-menu/">children’s meals and sides</a> before you go.</p>
+    </div>
+  </div>
+</section>
+<section class="sec">
+  <div class="wrap">
+    <h2 class="h2">Feeding a Group?</h2>
+    <p class="sub">Family meals on the Red Lobster Menu serve four or more. Here are the most popular, from lowest price up.</p>
+    <div class="fam">
+      <div><span>Platter</span><h3>Crispy Chicken Tenders</h3><b>$24.99</b></div>
+      <div><span>Platter</span><h3>Walt’s Favorite Shrimp</h3><b>$27.99</b></div>
+      <div><span>Family meal</span><h3>Fish Fry</h3><b>$45.99</b></div>
+      <div><span>Family meal</span><h3>Linguini Alfredo</h3><b>$51.99</b></div>
+      <div><span>Family feast</span><h3>Admiral’s Family Feast</h3><b>$66.99</b></div>
+      <div><span>Family feast</span><h3>Ultimate Family Feast</h3><b>$140.99</b></div>
+    </div>
+    <p class="after">Add family-size sides like Chesapeake Fries or coleslaw for $12.49 each.</p>
+  </div>
+</section>
+<section class="sec cream">
+  <div class="wrap nar tips">
+    <h2 class="h2">How to Order Smarter</h2>
+    <div class="tl">
+      <div><b>Start with biscuits</b><p>They come with most meals on the Red Lobster Menu, so you may not need a starter.</p></div>
+      <div><b>Pick shrimp for value</b><p>Shrimp plates cost $15.99 to $17.99 and are filling.</p></div>
+      <div><b>Try Friday Fish &amp; Chips</b><p>It drops to $15.99 as a daily deal.</p></div>
+      <div><b>Swap your side</b><p>Choose green beans or asparagus (90 cal) to keep it light.</p></div>
+    </div>
+    <p class="close">In short: the Red Lobster Menu works for a quick $10 lunch or a big $45 feast. Use the search at the top to find your dish fast, then check the section list for the full picture.</p>
+  </div>
+</section>
+<section class="sec" id="faq">
+  <div class="wrap nar">
+    <h2 class="h2">Red Lobster Menu FAQs</h2>
+<details class="fq" open><summary>How much does Red Lobster cost per person?</summary><p>Plan on about $20 to $35 per person for a main dish and a drink before tax and tip. Lunch can be under $15, while lobster feasts run $40 to $50.</p></details>
+<details class="fq"><summary>What comes free with a Red Lobster meal?</summary><p>Warm Cheddar Bay Biscuits come to the table with most meals. Extra biscuits to go cost $4.99 for a half dozen.</p></details>
+<details class="fq"><summary>What is the best value on the Red Lobster menu?</summary><p>The Admiral’s Feast ($26.99) gives you several seafood favourites on one plate, and the Sailor’s Platter is $20.99. For groups, family platters start at $24.99.</p></details>
+<details class="fq"><summary>Which Red Lobster dishes are lowest in calories?</summary><p>Grilled Shrimp (500), Garlic Shrimp Scampi (440), Atlantic Salmon (510) and the Garlic Lover’s Filet (340) are among the lightest mains.</p></details>
+<details class="fq"><summary>How much is the Ultimate Feast?</summary><p>The Ultimate Feast is $44.79 and has about 1,280 calories. Create Your Own Ultimate Feast costs $49.79.</p></details>
+<details class="fq"><summary>Is this the official Red Lobster website?</summary><p>No. This is an unofficial fan guide and is not affiliated with Red Lobster. Prices and calories are approximate and can vary by location.</p></details>
+  </div>
+</section>
+</main>
+<footer class="ft">
+  <div class="scales" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="big" aria-hidden="true">Red Lobster Menu</p>
+    <div class="ft-row">
+      <p class="ft-t">An easy guide to prices and calories.</p>
+      <nav aria-label="Footer"><a href="#sections">Sections</a><a href="#feasts">Feasts</a><a href="#faq">FAQ</a></nav>
+    </div>
+    <p class="disc">Disclaimer: This is an unofficial fan guide. It is not affiliated with, endorsed or sponsored by Red Lobster. All trademarks belong to their owners. Prices and calories are approximate and may vary by location.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var hb=document.querySelector('.hamb'),hd=document.querySelector('.hd');
+  hb.addEventListener('click',function(){var o=hd.classList.toggle('open');hb.setAttribute('aria-expanded',o);});
+  hd.querySelectorAll('.nav a,.cta').forEach(function(a){a.addEventListener('click',function(){hd.classList.remove('open');hb.setAttribute('aria-expanded','false');});});
+  var D=[["Garlic Linguini Alfredo", 6.99, "540", "Pastas & Bowls"], ["Teriyaki Shrimp Bowl", 12.49, "840", "Pastas & Bowls"], ["Teriyaki Chicken Bowl", 12.49, "1,000", "Pastas & Bowls"], ["Sesame-Soy Chicken Bowl", 15.99, "810", "Pastas & Bowls"], ["Chicken Caesar Bowl", 15.99, "720", "Pastas & Bowls"], ["Southwest Chicken Bowl", 15.99, "810", "Pastas & Bowls"], ["Shrimp Caesar Bowl", 16.99, "660", "Pastas & Bowls"], ["Southwest Shrimp Bowl", 16.99, "700", "Pastas & Bowls"], ["Cajun Chicken Linguini Alfredo", 18.99, "1,060", "Pastas & Bowls"], ["Classic Chicken Linguini Alfredo", 18.99, "1,010", "Pastas & Bowls"], ["Shrimp Linguini Alfredo", 19.99, "930", "Pastas & Bowls"], ["Sesame-Soy Salmon Bowl", 19.99, "1,140", "Pastas & Bowls"], ["Salmon Caesar Bowl", 19.99, "830", "Pastas & Bowls"], ["Steak Caesar Bowl", 19.99, "840", "Pastas & Bowls"], ["Crab & Shrimp Linguini Alfredo", 21.99, "1,450", "Pastas & Bowls"], ["Lobster & Shrimp Linguini", 25.99, "1,240", "Pastas & Bowls"], ["Soup, Salad & Cheddar Bay Biscuits", 9.99, "—", "Lunch Favorites"], ["Four-Cheese Flatbread", 9.99, "750", "Lunch Favorites"], ["Grilled Chicken Sandwich", 11.99, "1,190", "Lunch Favorites"], ["Cheeseburger", 11.99, "1,450", "Lunch Favorites"], ["Crunch-Fried Flounder Sandwich", 12.99, "1,580", "Lunch Favorites"], ["Chicken Alfredo Flatbread", 13.99, "1,240", "Lunch Favorites"], ["Crispy Chicken Tenders", 15.99, "950", "Lunch Favorites"], ["Sailor’s Platter", 20.99, "1,910", "Lunch Favorites"], ["Garlic Shrimp Scampi", 15.99, "440", "Shrimp Classics"], ["Walt’s Favorite Shrimp", 16.99, "520", "Shrimp Classics"], ["Grilled Shrimp", 16.99, "500", "Shrimp Classics"], ["Parrot Isle Coconut Shrimp", 17.99, "940", "Shrimp Classics"], ["Seaside Shrimp Trio", 22.99, "1,100", "Shrimp Classics"], ["New England Clam Chowder (cup)", 5.99, "280", "Starters & Soups"], ["Chicken Tortilla Soup (cup)", 5.99, "160", "Starters & Soups"], ["New England Clam Chowder (bowl)", 7.99, "500", "Starters & Soups"], ["Chicken Tortilla Soup (bowl)", 7.99, "250", "Starters & Soups"], ["Mozzarella Cheesesticks", 9.99, "730", "Starters & Soups"], ["Cheesy Garlic Bread", 9.99, "1,120", "Starters & Soups"], ["Seafood-Stuffed Mushrooms", 10.99, "360", "Starters & Soups"], ["Crispy Dragon Shrimp", 12.99, "1,010", "Starters & Soups"], ["Popcorn Shrimp", 12.99, "820", "Starters & Soups"], ["Lobster Dip", 14.99, "890", "Starters & Soups"], ["Hand-Breaded Calamari", 14.99, "1,000", "Starters & Soups"], ["Crab Queso", 14.99, "930", "Starters & Soups"], ["Lobster Flatbread", 16.99, "800", "Starters & Soups"], ["Signature Seaside Sampler", 17.99, "1,740", "Starters & Soups"], ["Garlic Lover’s Salmon", 23.99, "600", "Garlic Lover’s"], ["Garlic Lover’s Crab", 30.49, "—", "Garlic Lover’s"], ["Surf & Turf: Lobster & Sirloin", 37.79, "830", "Garlic Lover’s"], ["Garlic Lover’s Dream", 39.99, "990", "Garlic Lover’s"], ["Garlic Lover’s Lobster", 43.79, "650", "Garlic Lover’s"], ["Surf & Turf: Lobster & Filet", 46.78, "770", "Garlic Lover’s"], ["Admiral’s Feast", 26.99, "1,670", "Seafood Combinations"], ["Lobster, Shrimp and Salmon", 40.79, "1,180", "Seafood Combinations"], ["Lobster Lover’s Duo", 43.79, "600", "Seafood Combinations"], ["Ultimate Feast", 44.79, "1,280", "Seafood Combinations"], ["Create Your Own Ultimate Feast", 49.79, "—", "Seafood Combinations"], ["Sailor’s Boil", 28.99, "—", "Crab & Boils"], ["Crab Your Way", 35.49, "—", "Crab & Boils"], ["Mariner’s Boil", 44.79, "—", "Crab & Boils"], ["Crunch-Fried Flounder", 17.99, "1,170", "Chicken, Fish & Beef"], ["Fish & Chips", 17.99, "1,520", "Chicken, Fish & Beef"], ["Parmesan-Crusted Chicken", 18.99, "650", "Chicken, Fish & Beef"], ["Garlic Lover’s Sirloin", 19.79, "400", "Chicken, Fish & Beef"], ["Atlantic Salmon", 23.49, "510", "Chicken, Fish & Beef"], ["Salmon New Orleans", 28.49, "1,170", "Chicken, Fish & Beef"], ["Garlic Lover’s Filet", 28.79, "340", "Chicken, Fish & Beef"], ["Mac & Cheese", 6.99, "310", "Kids"], ["Grilled Chicken", 7.99, "170", "Kids"], ["Golden-Fried Fish", 8.49, "530", "Kids"], ["Brownie Dippers", 5.99, "670", "Desserts"], ["Chocolate Wave", 8.99, "1,110", "Desserts"], ["Key Lime Pie", 8.99, "580", "Desserts"], ["Classic Cheesecake", 9.99, "1,080", "Desserts"], ["Strawberry Cheesecake Bliss", 10.99, "1,170", "Desserts"], ["Brownie Overboard", 10.99, "1,020", "Desserts"], ["Coleslaw", 3.49, "110", "Sides & Extras"], ["Green Beans", 3.49, "90", "Sides & Extras"], ["Baked Potato", 3.49, "270", "Sides & Extras"], ["Mashed Potatoes", 3.49, "210", "Sides & Extras"], ["Seasoned Broccoli", 3.49, "190", "Sides & Extras"], ["Hush Puppies", 3.49, "420", "Sides & Extras"], ["Chesapeake Fries", 3.49, "510", "Sides & Extras"], ["Orzo Rice", 3.49, "310", "Sides & Extras"], ["House Side Salad", 4.49, "160", "Sides & Extras"], ["Caesar Side Salad", 4.49, "360", "Sides & Extras"], ["Crispy Brussels Sprouts", 4.99, "380", "Sides & Extras"], ["Roasted Asparagus", 5.49, "90", "Sides & Extras"], ["Creamy Lobster Mashed Potatoes", 8.49, "350", "Sides & Extras"], ["Creamy Lobster Baked Potato", 8.49, "450", "Sides & Extras"], ["Add Garlic Shrimp Scampi", 8.49, "220", "Sides & Extras"], ["Add Snow Crab Legs", 15.99, "380", "Sides & Extras"], ["Add Maine Lobster Tail", 18.99, "420", "Sides & Extras"], ["Canned & Bottled Beverages", 2.5, "150–170", "Drinks"], ["Fountain Drinks", 3.79, "140–160", "Drinks"], ["Lemonades & Iced Teas", 3.79, "0–240", "Drinks"], ["Frozen Favorites & Refreshers", 6.49, "180–460", "Drinks"], ["Crispy Chicken Tenders Platter", 24.99, "4,850", "Family Meals"], ["Walt’s Favorite Shrimp Platter", 27.99, "1,220", "Family Meals"], ["Crunchy Popcorn Shrimp Platter", 30.99, "2,490", "Family Meals"], ["Parrot Isle Coconut Shrimp Platter", 32.99, "2,660", "Family Meals"], ["Game Day Bundle", 45.99, "—", "Family Meals"], ["Fish Fry Family Meal", 45.99, "7,530", "Family Meals"], ["Linguini Alfredo Family Meal", 51.99, "—", "Family Meals"], ["Admiral’s Family Feast", 66.99, "5,590", "Family Meals"], ["Sailor’s Boil Family Meal", 69.99, "—", "Family Meals"], ["Create Your Own Family Feast", 69.99, "—", "Family Meals"], ["Crab Your Way Family Meal", 82.99, "—", "Family Meals"], ["Mariner’s Boil Family Meal", 99.99, "—", "Family Meals"], ["Ultimate Family Feast", 140.99, "4,310", "Family Meals"]],q=document.getElementById('q'),mx=document.getElementById('mx'),res=document.getElementById('res'),fc=document.getElementById('fc');
+  function esc(s){return s.replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c];});}
+  function up(){var v=q.value.trim().toLowerCase(),m=+mx.value;
+    var r=D.filter(function(d){return d[1]<=m&&(!v||d[0].toLowerCase().indexOf(v)>-1||d[3].toLowerCase().indexOf(v)>-1);}).sort(function(a,b){return a[1]-b[1];});
+    fc.textContent=r.length+' dish'+(r.length==1?'':'es')+' found'+(r.length>8?' · showing the 8 lowest prices':'');
+    res.innerHTML=r.slice(0,8).map(function(d){return '<li><div><b>'+esc(d[0])+'</b><span>'+esc(d[3])+' · '+d[2]+' cal</span></div><em>$'+d[1].toFixed(2)+'</em></li>';}).join('');}
+  q.addEventListener('input',up);mx.addEventListener('change',up);q.value='shrimp';up();
+})();
+</script>
+</body>
+</html>
